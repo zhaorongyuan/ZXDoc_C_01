@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="..\CRC\ARINC825.c" />
+    <ClCompile Include="..\ImGUI\imgui_docking\backends\imgui_impl_glfw.cpp" />
+    <ClCompile Include="..\ImGUI\imgui_docking\backends\imgui_impl_opengl3.cpp" />
+    <ClCompile Include="..\ImGUI\imgui_docking\imgui.cpp" />
+    <ClCompile Include="..\ImGUI\imgui_docking\imgui_draw.cpp" />
+    <ClCompile Include="..\ImGUI\imgui_docking\imgui_tables.cpp" />
+    <ClCompile Include="..\ImGUI\imgui_docking\imgui_widgets.cpp" />
+    <ClCompile Include="..\ImGUI\VolantCtrlGUI\VolantCtrlGUI.cpp" />
+    <ClCompile Include="..\Interface\ZXDocInterface\ZXDocInterface.cpp" />
+    <ClCompile Include="..\Main\Src\main.cpp" />
+    <ClCompile Include="..\Protocol\Protocal_Volant.cpp" />
+    <ClCompile Include="..\Protocol\Protocal_Volant_Types.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="..\CRC\ARINC825.h" />
+    <ClInclude Include="..\ImGUI\imgui_docking\backends\imgui_impl_glfw.h" />
+    <ClInclude Include="..\ImGUI\imgui_docking\backends\imgui_impl_opengl3.h" />
+    <ClInclude Include="..\ImGUI\imgui_docking\backends\imgui_impl_opengl3_loader.h" />
+    <ClInclude Include="..\ImGUI\imgui_docking\examples\libs\glfw\include\GLFW\glfw3.h" />
+    <ClInclude Include="..\ImGUI\imgui_docking\examples\libs\glfw\include\GLFW\glfw3native.h" />
+    <ClInclude Include="..\ImGUI\imgui_docking\imgui.h" />
+    <ClInclude Include="..\ImGUI\ImGUI_Font\Font.h" />
+    <ClInclude Include="..\ImGUI\VolantCtrlGUI\VolantCtrlGUI.h" />
+    <ClInclude Include="..\Interface\ZXDocInterface\ZXDocInterface.h" />
+    <ClInclude Include="..\Main\Inc\main.h" />
+    <ClInclude Include="..\Platform Types\Platform_Types.h" />
+    <ClInclude Include="..\Protocol\Protocal_Volant.h" />
+    <ClInclude Include="..\Protocol\Protocal_Volant_Types.h" />
+    <ClInclude Include="..\ZXDocComm\Inc\ZXDocComm.h" />
+    <ClInclude Include="..\ZXDocComm\Inc\ZXDocCommon.h" />
+    <ClInclude Include="resource.h" />
+    <ClInclude Include="resource1.h" />
+    <ClInclude Include="resource2.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="ZXDoc_C_Project1.rc" />
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="D:\Backup\Downloads\z.ico" />
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>17.0</VCProjectVersion>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectGuid>{836d4be3-c92c-4958-8655-5eb67c92c688}</ProjectGuid>
+    <RootNamespace>ZXDocCProject</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <AdditionalIncludeDirectories>C:\Users\Administrator\Desktop\ZXDoc_Api_C++\ZXDoc_C_01\ImGUI\imgui_docking\examples\libs\glfw\include;C:\Users\Administrator\Desktop\ZXDoc_Api_C++\ZXDoc_C_01\ImGUI\imgui_docking\backends;C:\Users\Administrator\Desktop\ZXDoc_Api_C++\ZXDoc_C_01\ImGUI\imgui_docking;C:\Users\Administrator\Desktop\ZXDoc_Api_C++\ZXDoc_C_01\ImGUI\imgui_docking\examples\libs\glfw\include\GLFW;C:\Users\Administrator\Desktop\ZXDoc_Api_C++\ZXDoc_C_01\Interface\ZXDocInterface;C:\Users\Administrator\Desktop\ZXDoc_Api_C++\ZXDoc_C_01\Interface;C:\Users\Administrator\Desktop\ZXDoc_Api_C++\ZXDoc_C_01\Protocol;C:\Users\Administrator\Desktop\ZXDoc_Api_C++\ZXDoc_C_01\Platform Types;C:\Users\Administrator\Desktop\ZXDoc_Api_C++\ZXDoc_C_01\CRC;C:\Users\Administrator\Desktop\ZXDoc_Api_C++\ZXDoc_C_01\Main\Inc;C:\Users\Administrator\Desktop\ZXDoc_Api_C++\ZXDoc_C_01\ZXDocComm\Inc;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <MinimalRebuild>false</MinimalRebuild>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalLibraryDirectories>C:\Users\Administrator\Desktop\ZXDoc_Api_C++\ZXDoc_C_01\ImGUI\imgui_docking;C:\Users\Administrator\Desktop\ZXDoc_Api_C++\ZXDoc_C_01\ImGUI\imgui_docking\examples\libs\glfw\lib-vc2010-64;C:\Users\Administrator\Desktop\ZXDoc_Api_C++\ZXDoc_C_01\ZXDocComm\lib\x64;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalDependencies>ZXDocComm.lib;opengl32.lib;glfw3.lib;%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <AdditionalIncludeDirectories>C:\Users\Administrator\Desktop\ZXDoc_Api_C++\ZXDoc_C_01\ImGUI\imgui_docking\examples\libs\glfw\include;C:\Users\Administrator\Desktop\ZXDoc_Api_C++\ZXDoc_C_01\ImGUI\imgui_docking\backends;C:\Users\Administrator\Desktop\ZXDoc_Api_C++\ZXDoc_C_01\ImGUI\imgui_docking;C:\Users\Administrator\Desktop\ZXDoc_Api_C++\ZXDoc_C_01\ImGUI\imgui_docking\examples\libs\glfw\include\GLFW;C:\Users\Administrator\Desktop\ZXDoc_Api_C++\ZXDoc_C_01\Interface\ZXDocInterface;C:\Users\Administrator\Desktop\ZXDoc_Api_C++\ZXDoc_C_01\Interface;C:\Users\Administrator\Desktop\ZXDoc_Api_C++\ZXDoc_C_01\Protocol;C:\Users\Administrator\Desktop\ZXDoc_Api_C++\ZXDoc_C_01\Platform Types;C:\Users\Administrator\Desktop\ZXDoc_Api_C++\ZXDoc_C_01\CRC;C:\Users\Administrator\Desktop\ZXDoc_Api_C++\ZXDoc_C_01\Main\Inc;C:\Users\Administrator\Desktop\ZXDoc_Api_C++\ZXDoc_C_01\ZXDocComm\Inc;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <MinimalRebuild>false</MinimalRebuild>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalLibraryDirectories>C:\Users\Administrator\Desktop\ZXDoc_Api_C++\ZXDoc_C_01\ImGUI\imgui_docking;C:\Users\Administrator\Desktop\ZXDoc_Api_C++\ZXDoc_C_01\ImGUI\imgui_docking\examples\libs\glfw\lib-vc2010-64;C:\Users\Administrator\Desktop\ZXDoc_Api_C++\ZXDoc_C_01\ZXDocComm\lib\x64;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalDependencies>ZXDocComm.lib;opengl32.lib;glfw3.lib;%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+  </ItemDefinitionGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets" />
+</Project>

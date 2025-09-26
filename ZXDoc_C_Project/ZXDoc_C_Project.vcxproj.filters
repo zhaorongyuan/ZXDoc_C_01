@@ -1,0 +1,157 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="源文件">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="头文件">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="资源文件">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="头文件\ZXDocComm">
+      <UniqueIdentifier>{dea7b9b5-d7ab-4025-a119-1d645d520f18}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="头文件\CRC">
+      <UniqueIdentifier>{d021390e-1f16-471b-9adb-f574c734f189}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="头文件\Platform Types">
+      <UniqueIdentifier>{834511cf-61c1-48d4-8e67-44e4660de1c6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="头文件\Interface">
+      <UniqueIdentifier>{0ebed315-4567-47fb-b301-c210a2675e5d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\Main">
+      <UniqueIdentifier>{0d97c687-06f6-482a-8ab3-4ac5e167b78f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="头文件\Protocol">
+      <UniqueIdentifier>{fc36adfc-f0b5-476f-8b73-67cf35dbd7b7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="头文件\ImGUI">
+      <UniqueIdentifier>{46464aec-d4c6-449c-9948-c9b5dbfc1b99}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="头文件\ImGUI\Backends">
+      <UniqueIdentifier>{69293f05-670a-40d3-85b4-f59d8d5dcf2d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="头文件\ImGUI\Imgui_docking">
+      <UniqueIdentifier>{2c03a505-4926-4460-ab04-2ae0f16697c1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="头文件\ImGUI\ImGUI_Font">
+      <UniqueIdentifier>{359c1769-6583-4c7b-8d48-4cd8c8b1a071}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="头文件\ImGUI\VolantCtrlGUI">
+      <UniqueIdentifier>{e1a7cdc4-4d58-4bb9-8400-efba605165bd}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="..\CRC\ARINC825.c">
+      <Filter>头文件\CRC</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Main\Src\main.cpp">
+      <Filter>源文件\Main</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Interface\ZXDocInterface\ZXDocInterface.cpp">
+      <Filter>头文件\Interface</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Protocol\Protocal_Volant.cpp">
+      <Filter>头文件\Protocol</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Protocol\Protocal_Volant_Types.cpp">
+      <Filter>头文件\Protocol</Filter>
+    </ClCompile>
+    <ClCompile Include="..\ImGUI\imgui_docking\backends\imgui_impl_glfw.cpp">
+      <Filter>头文件\ImGUI\Backends</Filter>
+    </ClCompile>
+    <ClCompile Include="..\ImGUI\imgui_docking\backends\imgui_impl_opengl3.cpp">
+      <Filter>头文件\ImGUI\Backends</Filter>
+    </ClCompile>
+    <ClCompile Include="..\ImGUI\imgui_docking\imgui.cpp">
+      <Filter>头文件\ImGUI\Imgui_docking</Filter>
+    </ClCompile>
+    <ClCompile Include="..\ImGUI\imgui_docking\imgui_draw.cpp">
+      <Filter>头文件\ImGUI\Imgui_docking</Filter>
+    </ClCompile>
+    <ClCompile Include="..\ImGUI\imgui_docking\imgui_tables.cpp">
+      <Filter>头文件\ImGUI\Imgui_docking</Filter>
+    </ClCompile>
+    <ClCompile Include="..\ImGUI\imgui_docking\imgui_widgets.cpp">
+      <Filter>头文件\ImGUI\Imgui_docking</Filter>
+    </ClCompile>
+    <ClCompile Include="..\ImGUI\VolantCtrlGUI\VolantCtrlGUI.cpp">
+      <Filter>头文件\ImGUI\VolantCtrlGUI</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="resource.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="..\ZXDocComm\Inc\ZXDocComm.h">
+      <Filter>头文件\ZXDocComm</Filter>
+    </ClInclude>
+    <ClInclude Include="..\ZXDocComm\Inc\ZXDocCommon.h">
+      <Filter>头文件\ZXDocComm</Filter>
+    </ClInclude>
+    <ClInclude Include="..\CRC\ARINC825.h">
+      <Filter>头文件\CRC</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Platform Types\Platform_Types.h">
+      <Filter>头文件\Platform Types</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Interface\ZXDocInterface\ZXDocInterface.h">
+      <Filter>头文件\Interface</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Main\Inc\main.h">
+      <Filter>源文件\Main</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Protocol\Protocal_Volant_Types.h">
+      <Filter>头文件\Protocol</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Protocol\Protocal_Volant.h">
+      <Filter>头文件\Protocol</Filter>
+    </ClInclude>
+    <ClInclude Include="..\ImGUI\imgui_docking\backends\imgui_impl_glfw.h">
+      <Filter>头文件\ImGUI\Backends</Filter>
+    </ClInclude>
+    <ClInclude Include="..\ImGUI\imgui_docking\backends\imgui_impl_opengl3.h">
+      <Filter>头文件\ImGUI\Backends</Filter>
+    </ClInclude>
+    <ClInclude Include="..\ImGUI\imgui_docking\backends\imgui_impl_opengl3_loader.h">
+      <Filter>头文件\ImGUI\Backends</Filter>
+    </ClInclude>
+    <ClInclude Include="..\ImGUI\imgui_docking\imgui.h">
+      <Filter>头文件\ImGUI\Imgui_docking</Filter>
+    </ClInclude>
+    <ClInclude Include="..\ImGUI\imgui_docking\examples\libs\glfw\include\GLFW\glfw3.h">
+      <Filter>头文件\ImGUI\Backends</Filter>
+    </ClInclude>
+    <ClInclude Include="..\ImGUI\imgui_docking\examples\libs\glfw\include\GLFW\glfw3native.h">
+      <Filter>头文件\ImGUI\Backends</Filter>
+    </ClInclude>
+    <ClInclude Include="..\ImGUI\ImGUI_Font\Font.h">
+      <Filter>头文件\ImGUI\ImGUI_Font</Filter>
+    </ClInclude>
+    <ClInclude Include="..\ImGUI\VolantCtrlGUI\VolantCtrlGUI.h">
+      <Filter>头文件\ImGUI\VolantCtrlGUI</Filter>
+    </ClInclude>
+    <ClInclude Include="resource1.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="resource2.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="ZXDoc_C_Project1.rc">
+      <Filter>资源文件</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="D:\Backup\Downloads\z.ico">
+      <Filter>资源文件</Filter>
+    </Image>
+  </ItemGroup>
+</Project>
